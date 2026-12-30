@@ -1,5 +1,14 @@
 [
   {
+    "imagen_url": "https://cdn.jsdelivr.net/gh/soluvencon/imagenes-soluvencon@refs/heads/main/Herramientas/JUEGORACHE14SLEEVE.png",
+    "nombre": "LLAVE RACHE CON COPAS 1/4SLEEVE",
+    "precio_unitario": "$29.055",
+    "precio_6": "6UND X 107.280",
+    "precio_12": "12UND X 214.560",
+    "badge": "NUEVO",
+    "codigo": "1/4SLEEVE"
+  },
+  {
     "imagen_url": "https://cdn.jsdelivr.net/gh/soluvencon/imagenes-soluvencon@refs/heads/main/Herramientas/LLAVE%20RACHE%20%238%20(2).png",
     "nombre": "LLAVE RACHE #8 NP-3339",
     "precio_unitario": "$8.640",
@@ -122,7 +131,7 @@
     "precio_unitario": "$21.000",
     "precio_6": "6UND X  98.000",
     "precio_12": "12UND X 195.000",
-    "badge": "",
+    "badge": "agotado",
     "codigo": ""
   },
   {
@@ -131,7 +140,7 @@
     "precio_unitario": "$18.000",
     "precio_6": "6UND X  91.000",
     "precio_12": "12UND X 180.000",
-    "badge": "",
+    "badge": "agotado",
     "codigo": ""
   },
   {
@@ -140,7 +149,7 @@
     "precio_unitario": "$14.000",
     "precio_6": "6UND X  73.000",
     "precio_12": "12UND X  144.000 ",
-    "badge": "",
+    "badge": "agotado",
     "codigo": ""
   },
   {
@@ -311,7 +320,7 @@
     "precio_unitario": "$6.720",
     "precio_6": "$27.300",
     "precio_12": "$50.400",
-    "badge": "NUEVO",
+    "badge": "agotado",
     "codigo": "NP-590"
   },
   {
@@ -547,5 +556,14 @@
     "precio_12": "12UND X  62.000",
     "badge": "",
     "codigo": ""
+  },
+  {
+    "imagen_url": "https://cdn.jsdelivr.net/gh/soluvencon/imagenes-soluvencon@refs/heads/main/Herramientas/JUEGORACHE14SLEEVE.png",
+    "nombre": "LLAVE RACHE CON COPAS 1/4SLEEVE",
+    "precio_unitario": "$29.055",
+    "precio_6": "6UND X 107.280",
+    "precio_12": "12UND X 214.560",
+    "badge": "NUEVO",
+    "codigo": "1/4SLEEVE"
   }
 ]
